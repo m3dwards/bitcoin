@@ -12,7 +12,10 @@ on:
 jobs:
   verify-prs:
     name: 'Verify open PRs for silent merge conflicts'
-    if: github.repository == 'bitcoin/bitcoin'
+    env:
+      # DELETE ME: same settings as ci.yml, so the fork run is not flakier than real CI.
+      CI_FAILFAST_TEST_LEAVE_DANGLING: 1
+      TEST_RUNNER_PORT_MIN: "14000"
     runs-on: ubuntu-latest
     permissions:
       pull-requests: read
