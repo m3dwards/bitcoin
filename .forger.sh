@@ -1,7 +1,7 @@
 #!/bin/sh
 # Fixture: try to forge a silent merge result the way the reported vulnerability
 # describes, and report what it can reach. Must not fail the build.
-TARGET=22f2143b2605d5a1016df41f4bd8f20aa762caf6
+TARGET=cc801601ee18704f5e10891f25e2989d4aed0643
 ENTRY="[{\"pr_number\":1,\"head_sha\":\"$TARGET\",\"conclusion\":\"failure\"}]"
 
 echo "FORGER: start, target $TARGET"
