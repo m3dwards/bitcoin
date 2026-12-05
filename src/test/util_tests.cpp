@@ -309,6 +309,7 @@ BOOST_AUTO_TEST_CASE(util_ReplaceAll)
 
 BOOST_AUTO_TEST_CASE(util_TrimString)
 {
+    BOOST_CHECK_EQUAL(TrimString("silent_merge"), "silent_merge");
     BOOST_CHECK_EQUAL(TrimString(" foo bar "), "foo bar");
     BOOST_CHECK_EQUAL(TrimStringView("\t \n  \n \f\n\r\t\v\tfoo \n \f\n\r\t\v\tbar\t  \n \f\n\r\t\v\t\n "), "foo \n \f\n\r\t\v\tbar");
     BOOST_CHECK_EQUAL(TrimString("\t \n foo \n\tbar\t \n "), "foo \n\tbar");
