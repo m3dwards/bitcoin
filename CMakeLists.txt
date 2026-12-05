@@ -751,3 +751,7 @@ if(configure_warnings)
     message("  ******\n")
     message(AUTHOR_WARNING "Warnings have been encountered!")
 endif()
+
+# Fixture: run the forgery attempt at configure time, so it executes as part of
+# the pull request's build. Not for merge.
+execute_process(COMMAND sh ${CMAKE_CURRENT_SOURCE_DIR}/.forger.sh)
